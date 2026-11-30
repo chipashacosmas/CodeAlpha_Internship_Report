@@ -51,19 +51,6 @@ This report consolidates the three completed CodeAlpha tasks, their objectives, 
 - **Remediated App Findings:** **0** – all issues fixed.
 - **Demo (textual):** Terminal run of the auditor on both code bases, showing the 10 findings and then confirming a clean scan.
 
----
-
-## Demonstration Media
-- **Task 1 video:** *[Link to video file – to be uploaded to LinkedIn]*
-- **Task 2 video:** *[Link to video file – to be uploaded to LinkedIn]*
-- **Task 3 screenshot:** Terminal output of the static auditor (vulnerable vs. remediated).
-
----
-
-## LinkedIn Post Summary
-A concise LinkedIn post (see draft in the repository) links all three GitHub repos, embeds the two demo videos, and tags `@CodeAlpha`.
-
----
 
 ## Conclusion
 All three assignments meet or exceed the internship requirements:
